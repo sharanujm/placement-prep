@@ -1,0 +1,24 @@
+# Java / Maven
+/target/
+*.class
+*.war
+*.jar
+.project
+.classpath
+.settings/
+
+# Node / React
+node_modules/
+build/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Env files
+.env
